@@ -1,0 +1,45 @@
+{
+    "admin": {
+        "pin": "admin123"
+    },
+    "accounts": {
+        "724405": {
+            "name": "Moksh R Jain",
+            "phone": "8310353103",
+            "aadhaar": "564654",
+            "pan": "5454",
+            "pin": "3137",
+            "balance": 12117747767.0,
+            "transactions": [
+                {
+                    "type": "deposit",
+                    "amount": 12121312123.0,
+                    "date": "2026-06-08 12:26:34",
+                    "balance_after": 12121312123.0
+                },
+                {
+                    "type": "withdrawal",
+                    "amount": 3564356.0,
+                    "date": "2026-06-08 12:29:30",
+                    "balance_after": 12117747767.0
+                }
+            ]
+        },
+        "382567": {
+            "name": "hemanth",
+            "phone": "9108118198",
+            "aadhaar": "750907339987",
+            "pan": "DFJPJ9426L",
+            "pin": "4351",
+            "balance": 300000.0,
+            "transactions": [
+                {
+                    "type": "deposit",
+                    "amount": 300000.0,
+                    "date": "2026-06-08 12:37:50",
+                    "balance_after": 300000.0
+                }
+            ]
+        }
+    }
+}
